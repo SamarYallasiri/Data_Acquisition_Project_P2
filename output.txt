@@ -1,0 +1,63 @@
+rasp@rasp:~/LDD_Project/claude $ sudo ./user_app 
+
+========================================
+      DATA ACQUISITION APPLICATION
+========================================
+
+Driver opened: /dev/data_acquisition
+
+Reading data from USB path: /media/rasp/6638-88E3/input.txt
+USB data received: 26 bytes
+Input data delivered to data_acquisition driver (26 bytes)
+
+Acquisition configured
+
+NVMe output file:
+/mnt/nvme/capture.bin
+
+----------------------------------------
+Waiting for GPIO17 switch...
+Press the switch to start acquisition.
+----------------------------------------
+
+Writing data to NVMe...
+NVMe write started
+
+LED GPIO27 = ON
+Data is being stored in NVMe...
+
+========================================
+CAPTURE READ COMPLETE
+========================================
+LED GPIO27 = OFF
+NVMe write complete
+NVMe write completed
+Total written: 26 bytes
+
+NVMe file closed.
+
+========================================
+       READING DATA BACK FROM NVMe
+========================================
+NVMe read started
+File : /mnt/nvme/capture.bin
+
+File contents:
+----------------------------------------
+Hi hello How are You.....
+
+----------------------------------------
+File read complete
+NVMe read completed
+Bytes read from NVMe : 26
+----------------------------------------
+
+========================================
+DATA ACQUISITION FINISHED
+========================================
+Output file : /mnt/nvme/capture.bin
+Total bytes : 26
+========================================
+rasp@rasp:~/LDD_Project/claude $ 
+
+
